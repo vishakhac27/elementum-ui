@@ -3,7 +3,27 @@
   justify-content: space-between;
   align-items: center;
   padding: 20px 50px;
-  position: relative;
+
+   position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: white;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+#home,
+#studio,
+#services,
+#contact,
+#faqs {
+  scroll-margin-top: 90px; 
+}
+body{
+  padding-top: 80px;
 }
 
 .logo {
