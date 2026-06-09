@@ -3,7 +3,7 @@
   padding: 0;
   box-sizing: border-box;
 }
-
+/* home css*/
 .hero {
   display: flex;
   flex-direction: column;
@@ -153,6 +153,8 @@
     width: 65px;
     height: 65px;
   }
+
+  /* studio css*/
 }
 .part{
     display: flex;
@@ -270,7 +272,7 @@
 
 
 
-/* Mobile */
+
 @media (max-width: 768px) {
   .part {
     flex-direction: column;
@@ -352,6 +354,7 @@
   }
 }
 
+/* services css*/
 .services{
     display: flex;
     flex-direction: column;
@@ -410,7 +413,7 @@
   }
 }
 
-/* Mobile */
+
 @media (max-width: 768px) {
   .service-title {
     text-align: center;
@@ -445,7 +448,7 @@
   }
 }
 
-/* Small Mobile */
+
 @media (max-width: 480px) {
   .service-text {
     font-size: 1.8rem;
@@ -465,7 +468,7 @@
 }
 
 
-
+/* contact css*/
 .contact{
     display: flex;
     flex-direction: row;
@@ -607,7 +610,7 @@ bottom: 0;
   }
 }
 
-/* Small Mobile */
+
 @media (max-width: 480px) {
   .cus1,
   .cus2,
